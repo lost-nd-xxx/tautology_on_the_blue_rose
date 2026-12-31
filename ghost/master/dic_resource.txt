@@ -1,55 +1,55 @@
-—kero.recommendrootbutton.visible
+ï¼ kero.recommendrootbutton.visible
 0
 
-—portalrootbutton.visible
+ï¼ portalrootbutton.visible
 0
 
-—sakura.recommendbuttoncaption
-”z•zŒ³^˜A—æ
+ï¼ sakura.recommendbuttoncaption
+é…å¸ƒå…ƒï¼é€£çµ¡å…ˆ
 
-–sakura.recommendsites
-”z•zŒ³
+ï¼Šsakura.recommendsites
+é…å¸ƒå…ƒ
 http://lnx.flop.jp/
 
-–sakura.recommendsites
-XV—š—ğ
+ï¼Šsakura.recommendsites
+æ›´æ–°å±¥æ­´
 https://lost-nd-xxx.hateblo.jp/category/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E6%9B%B4%E6%96%B0%EF%BC%9A%E3%81%B6%E3%82%8B%E3%81%B0%E3%82%89
 
-–sakura.recommendsites
+ï¼Šsakura.recommendsites
 -
 
-–sakura.recommendsites
-ìÒ‚Ö˜A—
+ï¼Šsakura.recommendsites
+ä½œè€…ã¸é€£çµ¡
 http://lnx.flop.jp/form/postmail.html
 
 
 
-—menu.sidebar.bitmap.filename	iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1jmasterj||iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1j‚İ‚É‚Á‚Æ‚µ‚½j
+ï¼ menu.sidebar.bitmap.filename	ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰masterï¼‰||ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ã¿ã«ã£ã¨ã—ãŸï¼‰
 menu_sidebar.png
 
-—menu.background.bitmap.filename	iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1jmasterj||iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1j‚İ‚É‚Á‚Æ‚µ‚½j
+ï¼ menu.background.bitmap.filename	ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰masterï¼‰||ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ã¿ã«ã£ã¨ã—ãŸï¼‰
 menu_background.png
 
-—menu.foreground.bitmap.filename	iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1jmasterj||iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1j‚İ‚É‚Á‚Æ‚µ‚½j
+ï¼ menu.foreground.bitmap.filename	ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰masterï¼‰||ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ã¿ã«ã£ã¨ã—ãŸï¼‰
 menu_foreground.png
 
-—menu.background.font.color.r	iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1jmasterj||iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1j‚İ‚É‚Á‚Æ‚µ‚½j
+ï¼ menu.background.font.color.r	ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰masterï¼‰||ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ã¿ã«ã£ã¨ã—ãŸï¼‰
 255
-—menu.background.font.color.g	iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1jmasterj||iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1j‚İ‚É‚Á‚Æ‚µ‚½j
+ï¼ menu.background.font.color.g	ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰masterï¼‰||ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ã¿ã«ã£ã¨ã—ãŸï¼‰
 255
-—menu.background.font.color.b	iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1jmasterj||iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1j‚İ‚É‚Á‚Æ‚µ‚½j
+ï¼ menu.background.font.color.b	ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰masterï¼‰||ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ã¿ã«ã£ã¨ã—ãŸï¼‰
 255
 
-—menu.foreground.font.color.r	iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1jmasterj||iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1j‚İ‚É‚Á‚Æ‚µ‚½j
+ï¼ menu.foreground.font.color.r	ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰masterï¼‰||ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ã¿ã«ã£ã¨ã—ãŸï¼‰
 0
-—menu.foreground.font.color.g	iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1jmasterj||iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1j‚İ‚É‚Á‚Æ‚µ‚½j
+ï¼ menu.foreground.font.color.g	ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰masterï¼‰||ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ã¿ã«ã£ã¨ã—ãŸï¼‰
 0
-—menu.foreground.font.color.b	iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1jmasterj||iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1j‚İ‚É‚Á‚Æ‚µ‚½j
+ï¼ menu.foreground.font.color.b	ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰masterï¼‰||ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ã¿ã«ã£ã¨ã—ãŸï¼‰
 0
 
-—menu.separator.color.r	iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1jmasterj||iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1j‚İ‚É‚Á‚Æ‚µ‚½j
+ï¼ menu.separator.color.r	ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰masterï¼‰||ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ã¿ã«ã£ã¨ã—ãŸï¼‰
 82
-—menu.separator.color.g	iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1jmasterj||iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1j‚İ‚É‚Á‚Æ‚µ‚½j
+ï¼ menu.separator.color.g	ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰masterï¼‰||ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ã¿ã«ã£ã¨ã—ãŸï¼‰
 161
-—menu.separator.color.b	iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1jmasterj||iequaliƒoƒCƒg’l,1jiŒ»İ‚ÌƒVƒFƒ‹jiƒoƒCƒg’l,1j‚İ‚É‚Á‚Æ‚µ‚½j
+ï¼ menu.separator.color.b	ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰masterï¼‰||ï¼ˆequalï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ï¼ˆç¾åœ¨ã®ã‚·ã‚§ãƒ«ï¼‰ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰ã¿ã«ã£ã¨ã—ãŸï¼‰
 195

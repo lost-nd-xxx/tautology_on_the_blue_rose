@@ -1,18 +1,19 @@
-charset,Shift_JIS
+charset,UTF-8
+readme.charset,UTF-8
 type,ghost
 
-name,Â‚¢åKåN‚É“Í‚¢‚½ŒN‚Ö
+name,é’ã„è–”è–‡ã«å±Šã„ãŸå›ã¸
 
-sakura.name,”’‚¢—‚Æ•‚¢Î
-kero.name,ƒuƒ‹[ƒ[ƒY
+sakura.name,ç™½ã„é››ã¨é»’ã„çŸ³
+kero.name,ãƒ–ãƒ«ãƒ¼ãƒ­ãƒ¼ã‚º
 
 craftman,lost_nd_xxx
-craftmanw,‚ë‚·‚¦‚ñ
+craftmanw,ã‚ã™ãˆã‚“
 
 shiori,satori.dll
 icon,icon.ico
 icon.minimize,icon_minimize.ico
 
-install.accept,‚¤‚É‚ã‚Á‚Æ‚µ‚½
+install.accept,ã†ã«ã‚…ã£ã¨ã—ãŸ
 
 homeurl,https://lnx.flop.jp/ukgk/ghost/tautology_on_the_blue_rose/

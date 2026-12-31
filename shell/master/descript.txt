@@ -1,6 +1,7 @@
-charset,Shift_JIS
-craftman,eVeB
-craftmanw,eVeB
+charset,UTF-8
+readme.charset,UTF-8
+craftman,eVeã€‚
+craftmanw,eVeã€‚
 craftmanurl,https://in0the0rain.web.fc2.com/
 id,Unyu_freeshell
 name,master
@@ -8,9 +9,9 @@ type,shell
 seriko.use_self_alpha,1
 
 
-sakura.bindgroup110.name,Šá‹¾,8bit,
-sakura.bindgroup111.name,Šá‹¾,ƒAƒ“ƒ_[ƒŠƒ€,
-sakura.bindgroup112.name,Šá‹¾,ƒEƒFƒŠƒ“ƒgƒ“,
+sakura.bindgroup110.name,çœ¼é¡,8bit,
+sakura.bindgroup111.name,çœ¼é¡,ã‚¢ãƒ³ãƒ€ãƒ¼ãƒªãƒ ,
+sakura.bindgroup112.name,çœ¼é¡,ã‚¦ã‚§ãƒªãƒ³ãƒˆãƒ³,
 
 
 sakura.menuitem4,112

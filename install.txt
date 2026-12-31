@@ -1,5 +1,5 @@
-charset,Shift_JIS
+charset,UTF-8
 type,ghost
 
-name,Â‚¢åKåN‚É“Í‚¢‚½ŒN‚Ö
+name,é’ã„è–”è–‡ã«å±Šã„ãŸå›ã¸
 directory,tautology_on_the_blue_rose
