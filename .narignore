@@ -1,0 +1,27 @@
+# Files excluded when creating the .nar (gitignore syntax).
+# .updateignore includes this file.
+# https://ssp.shillest.net/ukadoc/manual/descript_install.html
+
+# needed only by network updates (.updateignore includes it again)
+/delete.txt
+
+# network update files
+updates2.dau
+updates.txt
+
+# runtime data
+profile/
+satori_savedata.txt
+satori_savedata.sat
+satori_savedata.tmp
+satori_savebackup.txt
+satori_savebackup.sat
+
+# shells other than master (not part of this ghost's distribution)
+# To ship another shell, add "!/shell/<name>/" here
+/shell/*/
+!/shell/master/
+
+# these files
+/.narignore
+/.updateignore

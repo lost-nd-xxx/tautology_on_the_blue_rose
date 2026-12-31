@@ -1,0 +1,2316 @@
+charset,Shift_JIS
+
+descript
+{
+	version,1
+}
+
+
+
+/////////////////////////////【前髪：おでこ】
+////////////////腕01　目そらし
+
+surface000
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+surface001
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+surface002
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+surface003
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+surface004
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+
+
+/////////////////////////////腕02　目そらし
+surface005
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+surface006
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami01.png,0,0 
+}
+
+surface007
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+surface008
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+surface009
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+
+///////////////////////////腕01　目こっち見
+surface011
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao01.png,0,0 
+	element4,overlay,maegami01.png,0,0 
+}
+
+surface012
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao02.png,0,0 
+	element4,overlay,maegami01.png,0,0 
+}
+
+surface013
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao03.png,0,0 
+	element4,overlay,maegami01.png,0,0 
+}
+
+surface014
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao04.png,0,0 
+	element4,overlay,maegami01.png,0,0 
+}
+
+surface015
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao05.png,0,0 
+	element4,overlay,maegami01.png,0,0 
+}
+
+
+
+/////////////////////////////腕02　目こっち見
+surface016
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+surface017
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+surface018
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+surface019
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+surface020
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+///////////////////////////////////腕01　目逸らし　汗
+surface021
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface022
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface023
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+///////////////////////////////////腕02　目逸らし　汗
+surface024
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface025
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface026
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+
+
+///////////////////////////////////腕01　こっち見　汗
+surface027
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface028
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface029
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+///////////////////////////////////腕02　こっち見　汗
+surface030
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface031
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface032
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+
+
+///////////////////////////////////腕01　目逸らし　照れ
+surface033
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface034
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface035
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+
+/////////////////////////////////////////腕02　目逸らし　照れ
+surface036
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface037
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface038
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+
+////////////////////////////////////////腕01　こっち見　照れ
+surface039
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface040
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface041
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+//////////////////////////////////////腕02　こっち見　照れ
+surface042
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface043
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface044
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+///////////////////////////////////照れ汗　目逸らし
+surface045
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,tere.png,0,0
+	element6,overlay,ase.png,0,0
+}
+
+surface046
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,tere.png,0,0
+	element6,overlay,ase.png,0,0
+}
+
+
+surface047
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,tere.png,0,0
+	element6,overlay,ase.png,0,0
+}
+
+surface048
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,tere.png,0,0
+	element6,overlay,ase.png,0,0
+}
+
+///////////////////////////////////////こっち見
+surface049
+{	
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,tere.png,0,0
+	element6,overlay,ase.png,0,0
+}
+
+surface050
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami01.png,0,0
+	element5,overlay,tere.png,0,0
+	element6,overlay,ase.png,0,0
+}
+
+
+///////////////////////////////腕01　目閉じ
+surface051
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me05.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+surface052
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me05.png,0,0
+ 	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+surface053
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me05.png,0,0
+ 	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+surface054
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me05.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+surface055
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me05.png,0,0
+ 	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+
+
+////////////////////////////////腕02　目閉じ
+surface056
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me05.png,0,0
+	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+surface057
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me05.png,0,0
+	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+surface058
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me05.png,0,0
+	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+surface059
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me05.png,0,0
+	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+surface060
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me05.png,0,0
+	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami01.png,0,0
+}
+
+
+
+
+
+
+///////////////////////////【前髪 : ななめ】
+//	腕01　目そらし
+surface100
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao01.png,0,0 
+	element4,overlay,maegami02.png,0,0
+}
+
+surface101
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao02.png,0,0 
+	element4,overlay,maegami02.png,0,0
+}
+
+surface102
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao03.png,0,0 
+	element4,overlay,maegami02.png,0,0
+}
+
+surface103
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao04.png,0,0 
+	element4,overlay,maegami02.png,0,0
+}
+
+surface104
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao05.png,0,0 
+	element4,overlay,maegami02.png,0,0
+}
+
+
+
+//	腕02　目そらし
+surface105
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami02.png,0,0
+}
+
+surface106
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami02.png,0,0
+}
+
+surface107
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami02.png,0,0
+}
+
+surface108
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami02.png,0,0 
+}
+
+surface109
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami02.png,0,0
+}
+
+
+
+//	腕01　目こっち見
+surface111
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao01.png,0,0 
+	element4,overlay,maegami02.png,0,0
+}
+
+surface112
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami02.png,0,0
+}
+
+surface113
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao03.png,0,0 
+	element4,overlay,maegami02.png,0,0
+}
+
+surface114
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami02.png,0,0
+}
+
+surface115
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao05.png,0,0 
+	element4,overlay,maegami02.png,0,0
+}
+
+
+
+//	腕02　目こっち見
+surface116
+{
+	element0,base,0000.png,0,0 
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami02.png,0,0
+}
+
+surface117
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami02.png,0,0
+}
+
+surface118
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami02.png,0,0 
+}
+
+surface119
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao04.png,0,0 
+	element4,overlay,maegami02.png,0,0
+}
+
+surface120
+{
+	element0,base,0000.png,0,0
+	element1,overlay,kao05.png,0,0 
+	element2,overlay,ude02.png,0,0
+	element3,overlay,me03.png,0,0
+	element4,overlay,maegami02.png,0,0 
+}
+
+///////////////////////////////////腕01　目逸らし　汗
+surface121
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface122
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface123
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+///////////////////////////////////腕02　目逸らし　汗
+surface124
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface125
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface126
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+
+
+///////////////////////////////////腕01　こっち見　汗
+surface127
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface128
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface129
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+///////////////////////////////////腕02　こっち見　汗
+surface130
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface131
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface132
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+
+
+///////////////////////////////////腕01　目逸らし　照れ
+surface133
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface134
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface135
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+
+/////////////////////////////////////////腕02　目逸らし　照れ
+surface136
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface137
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface138
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+
+////////////////////////////////////////腕01　こっち見　照れ
+surface139
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface140
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface141
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+//////////////////////////////////////腕02　こっち見　照れ
+surface142
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface143
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface144
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+///////////////////////////////////照れ汗　目逸らし
+surface145
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,tere.png,0,0
+	element6,overlay,ase.png,0,0
+}
+
+surface146
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,tere.png,0,0
+	element6,overlay,ase.png,0,0
+}
+
+
+surface147
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,tere.png,0,0
+	element6,overlay,ase.png,0,0
+}
+
+surface148
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,tere.png,0,0
+	element6,overlay,ase.png,0,0
+}
+
+///////////////////////////////////////こっち見
+surface149
+{	
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,tere.png,0,0
+	element6,overlay,ase.png,0,0
+}
+
+surface150
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami02.png,0,0
+	element5,overlay,tere.png,0,0
+	element6,overlay,ase.png,0,0
+}
+
+
+///////////////////////////////腕01　目閉じ
+surface151
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me05.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami02.png,0,0
+}
+
+surface152
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me05.png,0,0
+ 	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami02.png,0,0
+}
+
+surface153
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me05.png,0,0
+ 	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami02.png,0,0
+}
+
+surface154
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me05.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami02.png,0,0
+}
+
+surface155
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me05.png,0,0
+ 	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami02.png,0,0
+}
+
+
+
+////////////////////////////////腕02　目閉じ
+surface156
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me05.png,0,0
+	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami02.png,0,0
+}
+
+surface157
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me05.png,0,0
+	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami02.png,0,0
+}
+
+surface158
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me05.png,0,0
+	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami02.png,0,0
+}
+
+surface159
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me05.png,0,0
+	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami02.png,0,0
+}
+
+surface160
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me05.png,0,0
+	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami02.png,0,0
+}
+
+
+////////////////////////////【前髪 : まっすぐ】
+//	腕01　目そらし
+surface200
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao01.png,0,0 
+	element4,overlay,maegami03.png,0,0
+}
+
+surface201
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami03.png,0,0
+}
+
+surface202
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao03.png,0,0 
+	element4,overlay,maegami03.png,0,0
+}
+
+surface203
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami03.png,0,0
+}
+
+surface204
+{
+	element0,base,0000.png,0,0 
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami03.png,0,0 
+}
+
+
+
+//	腕02　目そらし
+surface205
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami03.png,0,0
+}
+
+surface206
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao02.png,0,0 
+	element4,overlay,maegami03.png,0,0
+}
+
+surface207
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami03.png,0,0
+}
+
+surface208
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao04.png,0,0 
+	element4,overlay,maegami03.png,0,0
+}
+
+surface209
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami03.png,0,0
+}
+
+
+
+//	腕01　目こっち見
+surface211
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao01.png,0,0 
+	element4,overlay,maegami03.png,0,0
+}
+
+surface212
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami03.png,0,0 
+}
+
+surface213
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao03.png,0,0 
+	element4,overlay,maegami03.png,0,0 
+}
+
+surface214
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao04.png,0,0 
+	element4,overlay,maegami03.png,0,0 
+}
+
+surface215
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao05.png,0,0 
+	element4,overlay,maegami03.png,0,0 
+}
+
+
+//	腕02　目こっち見
+surface216
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao01.png,0,0 
+	element4,overlay,maegami03.png,0,0 
+}
+
+surface217
+{
+
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao02.png,0,0 
+	element4,overlay,maegami03.png,0,0
+}
+
+surface218
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao03.png,0,0 
+	element4,overlay,maegami03.png,0,0 
+}
+
+surface219
+{
+
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao04.png,0,0 
+	element4,overlay,maegami03.png,0,0 
+}
+
+surface220
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+	element3,overlay,kao05.png,0,0 
+	element4,overlay,maegami03.png,0,0
+}
+
+///////////////////////////////////腕01　目逸らし　汗
+surface221
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface222
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface223
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+///////////////////////////////////腕02　目逸らし　汗
+surface224
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface225
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface226
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+
+
+///////////////////////////////////腕01　こっち見　汗
+surface227
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface228
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface229
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+///////////////////////////////////腕02　こっち見　汗
+surface230
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface231
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+surface232
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,ase.png,0,0
+}
+
+
+
+///////////////////////////////////腕01　目逸らし　照れ
+surface233
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface234
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface235
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+
+/////////////////////////////////////////腕02　目逸らし　照れ
+surface236
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface237
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface238
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+
+////////////////////////////////////////腕01　こっち見　照れ
+surface239
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface240
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface241
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+//////////////////////////////////////腕02　こっち見　照れ
+surface242
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface243
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+surface244
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,tere.png,0,0
+}
+
+///////////////////////////////////照れ汗　目逸らし
+surface245
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,tere.png,0,0
+	element6,overlay,ase.png,0,0
+}
+
+surface246
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,tere.png,0,0
+	element6,overlay,ase.png,0,0
+}
+
+
+surface247
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,tere.png,0,0
+	element6,overlay,ase.png,0,0
+}
+
+surface248
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me01.png,0,0
+ 	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,tere.png,0,0
+	element6,overlay,ase.png,0,0
+}
+
+///////////////////////////////////////こっち見
+surface249
+{	
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,tere.png,0,0
+	element6,overlay,ase.png,0,0
+}
+
+surface250
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude02.png,0,0
+	element2,overlay,me03.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami03.png,0,0
+	element5,overlay,tere.png,0,0
+	element6,overlay,ase.png,0,0
+}
+
+
+///////////////////////////////腕01　目閉じ
+surface251
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me05.png,0,0
+ 	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami03.png,0,0
+}
+
+surface252
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me05.png,0,0
+ 	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami03.png,0,0
+}
+
+surface253
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me05.png,0,0
+ 	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami03.png,0,0
+}
+
+surface254
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me05.png,0,0
+ 	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami03.png,0,0
+}
+
+surface255
+{
+	element0,base,0000.png,0,0
+	element1,overlay,ude01.png,0,0
+	element2,overlay,me05.png,0,0
+ 	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami03.png,0,0
+}
+
+
+
+////////////////////////////////腕02　目閉じ
+surface256
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me05.png,0,0
+	element3,overlay,kao01.png,0,0
+	element4,overlay,maegami03.png,0,0
+}
+
+surface257
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me05.png,0,0
+	element3,overlay,kao02.png,0,0
+	element4,overlay,maegami03.png,0,0
+}
+
+surface258
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me05.png,0,0
+	element3,overlay,kao03.png,0,0
+	element4,overlay,maegami03.png,0,0
+}
+
+surface259
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me05.png,0,0
+	element3,overlay,kao04.png,0,0
+	element4,overlay,maegami03.png,0,0
+}
+
+surface260
+{
+	element0,base,0000.png,0,0
+ 	element1,overlay,ude02.png,0,0
+	element2,overlay,me05.png,0,0
+	element3,overlay,kao05.png,0,0
+	element4,overlay,maegami03.png,0,0
+}
+
+
+
+//////////////////////////////// うにゅ～～～～
+surface10
+{
+	element0,base,10.png,0,0
+}
+
+
+//////////////////////////////アニメーション
+
+//	前髪おでこ
+//目逸らし
+surface.append0-9,21-26
+{
+	animation0.interval,random,3
+	animation0.pattern0,overlay,1000,50,0,0
+	animation0.pattern1,overlay,1001,50,0,0
+	animation0.pattern2,overlay,1000,50-200,0,0
+	animation0.pattern3,overlay,-1,50,0,0
+}
+
+//ユーザ見
+surface.append11-20,27-32
+{
+	animation0.interval,random,3
+	animation0.pattern0,overlay,1002,50,0,0
+	animation0.pattern1,overlay,1001,50,0,0
+	animation0.pattern2,overlay,1002,50-200,0,0
+	animation0.pattern3,overlay,-1,50,0,0
+}
+
+
+//	前髪ななめ
+//目逸らし
+surface.append100-109,121-126
+{
+	animation0.interval,random,3
+	animation0.pattern0,overlay,2000,50,0,0
+	animation0.pattern1,overlay,2001,50,0,0
+	animation0.pattern2,overlay,2000,50-200,0,0
+	animation0.pattern3,overlay,-1,50,0,0
+}
+
+//ユーザ見
+surface.append111-120,127-132
+{
+	animation0.interval,random,3
+	animation0.pattern0,overlay,2002,50,0,0
+	animation0.pattern1,overlay,2001,50,0,0
+	animation0.pattern2,overlay,2002,50-200,0,0
+	animation0.pattern3,overlay,-1,50,0,0
+}
+
+//	前髪まっすぐ
+//目逸らし
+surface.append200-209,221-226
+{
+	animation0.interval,random,3
+	animation0.pattern0,overlay,3000,50,0,0
+	animation0.pattern1,overlay,3001,50,0,0
+	animation0.pattern2,overlay,3000,50-200,0,0
+	animation0.pattern3,overlay,-1,50,0,0
+}
+
+//ユーザ見
+surface.append211-220,227-232
+{
+	animation0.interval,random,3
+	animation0.pattern0,overlay,3002,50,0,0
+	animation0.pattern1,overlay,3001,50,0,0
+	animation0.pattern2,overlay,3002,50-200,0,0
+	animation0.pattern3,overlay,-1,50,0,0
+}
+
+
+//		まばたき用サフェたち
+//前髪おでこ用
+surface1000
+{
+	element0,base,me02.png,0,0
+	element1,overlay,maegami01.png,0,0
+}
+
+surface1001
+{
+	element0,base,me05.png,0,0
+	element1,overlay,maegami01.png,0,0
+}
+
+surface1002
+{
+	element0,base,me04.png,0,0
+	element1,overlay,maegami01.png,0,0
+}
+
+
+//前髪ななめ用
+surface2000
+{
+	element0,base,me02.png,0,0
+	element1,overlay,maegami02.png,0,0
+}
+
+surface2001
+{
+	element0,base,me05.png,0,0
+	element1,overlay,maegami02.png,0,0
+}
+
+surface2002
+{
+	element0,base,me04.png,0,0
+	element1,overlay,maegami02.png,0,0
+}
+
+//前髪まっすぐ用
+surface3000
+{
+	element0,base,me02.png,0,0
+	element1,overlay,maegami03.png,0,0
+}
+
+surface3001
+{
+	element0,base,me05.png,0,0
+	element1,overlay,maegami03.png,0,0
+}
+
+surface3002
+{
+	element0,base,me04.png,0,0
+	element1,overlay,maegami03.png,0,0
+}
+
+
+//////////////////////////////照れ
+
+//	前髪おでこ
+//目逸らし
+surface.append33-38
+{
+	animation0.interval,random,3
+	animation0.pattern0,overlay,1010,50,0,0
+	animation0.pattern1,overlay,1011,50,0,0
+	animation0.pattern2,overlay,1010,50-200,0,0
+	animation0.pattern3,overlay,-1,50,0,0
+}
+
+//ユーザ見
+surface.append39-44
+{
+	animation0.interval,random,3
+	animation0.pattern0,overlay,1012,50,0,0
+	animation0.pattern1,overlay,1011,50,0,0
+	animation0.pattern2,overlay,1012,50-200,0,0
+	animation0.pattern3,overlay,-1,50,0,0
+}
+
+
+//	前髪ななめ
+//目逸らし
+surface.append133-138
+{
+	animation0.interval,random,3
+	animation0.pattern0,overlay,2010,50,0,0
+	animation0.pattern1,overlay,2011,50,0,0
+	animation0.pattern2,overlay,2010,50-200,0,0
+	animation0.pattern3,overlay,-1,50,0,0
+}
+
+//ユーザ見
+surface.append139-144
+{
+	animation0.interval,random,3
+	animation0.pattern0,overlay,2012,50,0,0
+	animation0.pattern1,overlay,2011,50,0,0
+	animation0.pattern2,overlay,2012,50-200,0,0
+	animation0.pattern3,overlay,-1,50,0,0
+}
+
+//	前髪まっすぐ
+//目逸らし
+surface.append233-238
+{
+	animation0.interval,random,3
+	animation0.pattern0,overlay,3010,50,0,0
+	animation0.pattern1,overlay,3011,50,0,0
+	animation0.pattern2,overlay,3010,50-200,0,0
+	animation0.pattern3,overlay,-1,50,0,0
+}
+
+//ユーザ見
+surface.append239-244
+{
+	animation0.interval,random,3
+	animation0.pattern0,overlay,3012,50,0,0
+	animation0.pattern1,overlay,3011,50,0,0
+	animation0.pattern2,overlay,3012,50-200,0,0
+	animation0.pattern3,overlay,-1,50,0,0
+}
+
+
+//		まばたき用サフェたち
+//前髪おでこ用
+surface1010
+{
+	element0,base,me02.png,0,0
+	element1,overlay,maegami01.png,0,0
+	element2,overlay,tere.png,0,0
+}
+
+surface1011
+{
+	element0,base,me05.png,0,0
+	element1,overlay,maegami01.png,0,0
+	element2,overlay,tere.png,0,0
+}
+
+surface1012
+{
+	element0,base,me04.png,0,0
+	element1,overlay,maegami01.png,0,0
+	element2,overlay,tere.png,0,0
+}
+
+
+//前髪ななめ用
+surface2010
+{
+	element0,base,me02.png,0,0
+	element1,overlay,maegami02.png,0,0
+	element2,overlay,tere.png,0,0
+}
+
+surface2011
+{
+	element0,base,me05.png,0,0
+	element1,overlay,maegami02.png,0,0
+	element2,overlay,tere.png,0,0
+}
+
+surface2012
+{
+	element0,base,me04.png,0,0
+	element1,overlay,maegami02.png,0,0
+	element2,overlay,tere.png,0,0
+}
+
+//前髪まっすぐ用
+surface3010
+{
+	element0,base,me02.png,0,0
+	element1,overlay,maegami03.png,0,0
+	element2,overlay,tere.png,0,0
+}
+
+surface3011
+{
+	element0,base,me05.png,0,0
+	element1,overlay,maegami03.png,0,0
+	element2,overlay,tere.png,0,0
+}
+
+surface3012
+{
+	element0,base,me04.png,0,0
+	element1,overlay,maegami03.png,0,0
+	element2,overlay,tere.png,0,0
+}
+
+
+
+//////////////////////////////照れ 汗
+
+//	前髪おでこ
+//目逸らし
+surface.append45-48
+{
+	animation0.interval,random,3
+	animation0.pattern0,overlay,1020,50,0,0
+	animation0.pattern1,overlay,1021,50,0,0
+	animation0.pattern2,overlay,1020,50-200,0,0
+	animation0.pattern3,overlay,-1,50,0,0
+}
+
+//ユーザ見
+surface.append49-50
+{
+	animation0.interval,random,3
+	animation0.pattern0,overlay,1022,50,0,0
+	animation0.pattern1,overlay,1021,50,0,0
+	animation0.pattern2,overlay,1022,50-200,0,0
+	animation0.pattern3,overlay,-1,50,0,0
+}
+
+
+//	前髪ななめ
+//目逸らし
+surface.append145-148
+{
+	animation0.interval,random,3
+	animation0.pattern0,overlay,2020,50,0,0
+	animation0.pattern1,overlay,2021,50,0,0
+	animation0.pattern2,overlay,2020,50-200,0,0
+	animation0.pattern3,overlay,-1,50,0,0
+}
+
+//ユーザ見
+surface.append149-150
+{
+	animation0.interval,random,3
+	animation0.pattern0,overlay,2022,50,0,0
+	animation0.pattern1,overlay,2021,50,0,0
+	animation0.pattern2,overlay,2022,50-200,0,0
+	animation0.pattern3,overlay,-1,50,0,0
+}
+
+//	前髪まっすぐ
+//目逸らし
+surface.append245-248
+{
+	animation0.interval,random,3
+	animation0.pattern0,overlay,3020,50,0,0
+	animation0.pattern1,overlay,3021,50,0,0
+	animation0.pattern2,overlay,3020,50-200,0,0
+	animation0.pattern3,overlay,-1,50,0,0
+}
+
+//ユーザ見
+surface.append249-250
+{
+	animation0.interval,random,3
+	animation0.pattern0,overlay,3022,50,0,0
+	animation0.pattern1,overlay,3021,50,0,0
+	animation0.pattern2,overlay,3022,50-200,0,0
+	animation0.pattern3,overlay,-1,50,0,0
+}
+
+
+//		まばたき用サフェたち
+//前髪おでこ用
+surface1020
+{
+	element0,base,me02.png,0,0
+	element1,overlay,maegami01.png,0,0
+	element2,overlay,tere.png,0,0
+	element3,overlay,ase.png,0,0
+}
+
+surface1021
+{
+	element0,base,me05.png,0,0
+	element1,overlay,maegami01.png,0,0
+	element2,overlay,tere.png,0,0
+	element3,overlay,ase.png,0,0
+}
+
+surface1022
+{
+	element0,base,me04.png,0,0
+	element1,overlay,maegami01.png,0,0
+	element2,overlay,tere.png,0,0
+	element3,overlay,ase.png,0,0
+}
+
+
+//前髪ななめ用
+surface2020
+{
+	element0,base,me02.png,0,0
+	element1,overlay,maegami02.png,0,0
+	element2,overlay,tere.png,0,0
+	element3,overlay,ase.png,0,0
+}
+
+surface2021
+{
+	element0,base,me05.png,0,0
+	element1,overlay,maegami02.png,0,0
+	element2,overlay,tere.png,0,0
+	element3,overlay,ase.png,0,0
+}
+
+surface2022
+{
+	element0,base,me04.png,0,0
+	element1,overlay,maegami02.png,0,0
+	element2,overlay,tere.png,0,0
+	element3,overlay,ase.png,0,0
+}
+
+//前髪まっすぐ用
+surface3020
+{
+	element0,base,me02.png,0,0
+	element1,overlay,maegami03.png,0,0
+	element2,overlay,tere.png,0,0
+	element3,overlay,ase.png,0,0
+}
+
+surface3021
+{
+	element0,base,me05.png,0,0
+	element1,overlay,maegami03.png,0,0
+	element2,overlay,tere.png,0,0
+	element3,overlay,ase.png,0,0
+}
+
+surface3022
+{
+	element0,base,me04.png,0,0
+	element1,overlay,maegami03.png,0,0
+	element2,overlay,tere.png,0,0
+	element3,overlay,ase.png,0,0
+}
+
+
+
+//	眼鏡
+//きせかえアニメーション
+surface.append0-9,11-500
+{
+	animation110.interval,bind
+	animation110.pattern0,overlay,4003,0,0,0
+	animation110.collision110,131,119,319,168,megane
+}
+
+surface.append0-9,11-500
+{
+	animation111.interval,bind
+	animation111.pattern0,overlay,4002,0,0,0
+	animation111.collision111,149,119,306,176,megane
+}
+
+surface.append0-9,11-500
+{
+	animation112.interval,bind
+	animation112.pattern0,overlay,4001,0,0,0
+	animation112.collision112,148,127,313,167,megane
+}
+
+//きせかえ用サーフェス
+surface4001
+{
+	element0,base,megane01.png,0,0
+}
+
+surface4002
+{
+	element0,base,megane02.png,0,0
+}
+
+surface4003
+{
+	element0,base,megane03.png,0,0
+}
+
+
+
+
+
+
+//当たり判定
+surface.append0-9,11-500
+{
+	collisionex0,atama,polygon,223,6,268,15,302,46,326,86,335,105,132,112,143,63,178,22
+	collision1,205,184,259,209,kuti
+	collision2,111,327,326,424,mune
+}
+
+
+

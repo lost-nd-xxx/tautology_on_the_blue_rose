@@ -1,0 +1,5 @@
+charset,Shift_JIS
+type,ghost
+
+name,Â‚¢åKåN‚É“Í‚¢‚½ŒN‚Ö
+directory,tautology_on_the_blue_rose

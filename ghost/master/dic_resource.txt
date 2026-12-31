@@ -1,0 +1,55 @@
+＠kero.recommendrootbutton.visible
+0
+
+＠portalrootbutton.visible
+0
+
+＠sakura.recommendbuttoncaption
+配布元／連絡先
+
+＊sakura.recommendsites
+配布元
+http://lnx.flop.jp/
+
+＊sakura.recommendsites
+更新履歴
+https://lost-nd-xxx.hateblo.jp/category/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E6%9B%B4%E6%96%B0%EF%BC%9A%E3%81%B6%E3%82%8B%E3%81%B0%E3%82%89
+
+＊sakura.recommendsites
+-
+
+＊sakura.recommendsites
+作者へ連絡
+http://lnx.flop.jp/form/postmail.html
+
+
+
+＠menu.sidebar.bitmap.filename	（equal（バイト値,1）（現在のシェル）（バイト値,1）master）||（equal（バイト値,1）（現在のシェル）（バイト値,1）みにっとした）
+menu_sidebar.png
+
+＠menu.background.bitmap.filename	（equal（バイト値,1）（現在のシェル）（バイト値,1）master）||（equal（バイト値,1）（現在のシェル）（バイト値,1）みにっとした）
+menu_background.png
+
+＠menu.foreground.bitmap.filename	（equal（バイト値,1）（現在のシェル）（バイト値,1）master）||（equal（バイト値,1）（現在のシェル）（バイト値,1）みにっとした）
+menu_foreground.png
+
+＠menu.background.font.color.r	（equal（バイト値,1）（現在のシェル）（バイト値,1）master）||（equal（バイト値,1）（現在のシェル）（バイト値,1）みにっとした）
+255
+＠menu.background.font.color.g	（equal（バイト値,1）（現在のシェル）（バイト値,1）master）||（equal（バイト値,1）（現在のシェル）（バイト値,1）みにっとした）
+255
+＠menu.background.font.color.b	（equal（バイト値,1）（現在のシェル）（バイト値,1）master）||（equal（バイト値,1）（現在のシェル）（バイト値,1）みにっとした）
+255
+
+＠menu.foreground.font.color.r	（equal（バイト値,1）（現在のシェル）（バイト値,1）master）||（equal（バイト値,1）（現在のシェル）（バイト値,1）みにっとした）
+0
+＠menu.foreground.font.color.g	（equal（バイト値,1）（現在のシェル）（バイト値,1）master）||（equal（バイト値,1）（現在のシェル）（バイト値,1）みにっとした）
+0
+＠menu.foreground.font.color.b	（equal（バイト値,1）（現在のシェル）（バイト値,1）master）||（equal（バイト値,1）（現在のシェル）（バイト値,1）みにっとした）
+0
+
+＠menu.separator.color.r	（equal（バイト値,1）（現在のシェル）（バイト値,1）master）||（equal（バイト値,1）（現在のシェル）（バイト値,1）みにっとした）
+82
+＠menu.separator.color.g	（equal（バイト値,1）（現在のシェル）（バイト値,1）master）||（equal（バイト値,1）（現在のシェル）（バイト値,1）みにっとした）
+161
+＠menu.separator.color.b	（equal（バイト値,1）（現在のシェル）（バイト値,1）master）||（equal（バイト値,1）（現在のシェル）（バイト値,1）みにっとした）
+195
