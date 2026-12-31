@@ -1,0 +1,12 @@
+//meta info
+type,ghost
+name,青い薔薇に届いた君へ
+uuid,DW3/+rwjme1CIF7jlYxBjw==
+sakura.name,白い雛と黒い石
+kero.name,ブルーローズ
+has_terms,0
+craftman,ろすえん
+craftmanurl,https://lnx.flop.jp/
+homeurl,https://raw.githubusercontent.com/lost-nd-xxx/tautology_on_the_blue_rose/main/
+languages,Japanese
+tags,original

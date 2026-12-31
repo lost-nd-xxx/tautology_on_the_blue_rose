@@ -25,3 +25,12 @@ satori_savebackup.sat
 # these files
 /.narignore
 /.updateignore
+
+# GitHub
+.git
+.github
+.gitignore
+.gitattributes
+md5buildignore.txt
+developer_options.txt
+build

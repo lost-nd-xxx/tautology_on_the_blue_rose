@@ -16,4 +16,6 @@ icon.minimize,icon_minimize.ico
 
 install.accept,うにゅっとした
 
-homeurl,https://lnx.flop.jp/ukgk/ghost/tautology_on_the_blue_rose/
+homeurl,https://raw.githubusercontent.com/lost-nd-xxx/tautology_on_the_blue_rose/main/
+metainfo,https://raw.githubusercontent.com/lost-nd-xxx/tautology_on_the_blue_rose/main/.ukagaka/
+githubrepo,https://github.com/lost-nd-xxx/tautology_on_the_blue_rose
