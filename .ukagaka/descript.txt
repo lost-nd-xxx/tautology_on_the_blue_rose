@@ -9,4 +9,4 @@ craftman,ろすえん
 craftmanurl,https://lnx.flop.jp/
 homeurl,https://raw.githubusercontent.com/lost-nd-xxx/tautology_on_the_blue_rose/main/
 languages,Japanese
-tags,all-ages,original,male,female,serious,self-harm
+tags,r15,original,male,female,serious,self-harm,violence
